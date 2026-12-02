@@ -1856,3 +1856,9 @@
       type: word
       words:
         - "987600836"
+- name: MacCms
+  matchers:
+    - part: body
+      type: word
+      words:
+        - "MacCms"
