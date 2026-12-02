@@ -244,3 +244,12 @@
         - ACE\sXML\sGateway
       type: regex
   name: Cisco-ACE-XML-Gateway
+
+# Source: Cloudmap HTTP identity metadata: cloudcenter_installer
+- name: cloudcenter
+  vendor: cisco
+  matchers:
+    - part: title
+      type: word
+      words:
+        - CloudCenter Installer

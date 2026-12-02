@@ -87,3 +87,29 @@
       type: word
       words:
         - pgweb
+
+# Source: Cloudmap HTTP identity metadata: cve_2022_23221, springboot_h2_db_rce
+# Canonical Cloudmap key; related existing rule: H2 Console
+- name: h2
+  vendor: h2database
+  matchers:
+    - part: title
+      type: word
+      words:
+        - H2 Console
+
+# Source: Cloudmap HTTP identity metadata: meilisearch_unauth
+- name: meilisearch
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Meilisearch
+
+# Source: Cloudmap HTTP identity metadata: questdb_console
+- name: questdb
+  matchers:
+    - part: title
+      type: word
+      words:
+        - QuestDB · Console

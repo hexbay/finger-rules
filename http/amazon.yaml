@@ -136,3 +136,15 @@
   name: AWS-CodeBuild
   vendor: amazon
 
+# Source: https://github.com/awslabs/loom/blob/HEAD/frontend/index.html
+- name: aws_loom
+  matchers-condition: and
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Loom
+    - part: body
+      type: word
+      words:
+        - /assets/loom_favicon.png

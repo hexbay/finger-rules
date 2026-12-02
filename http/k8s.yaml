@@ -43,3 +43,12 @@
       type: word
       words:
         - Kuboard
+
+# Source: Cloudmap HTTP identity metadata: kube_state_metrics
+- name: kube_state_metrics
+  vendor: kubernetes
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kube-state-metrics

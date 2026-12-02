@@ -470,3 +470,12 @@
       type: word
       words:
         - Seata
+
+# Source: Cloudmap HTTP identity metadata: apache_shenyu_default_login
+- name: shenyu
+  vendor: apache
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Apache ShenYu Gateway

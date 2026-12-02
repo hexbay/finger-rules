@@ -12,3 +12,12 @@
       type: word
       words:
         - "posstaticfooter"
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_6648
+- name: ap_pagebuilder
+  vendor: apollotheme
+  matchers:
+    - part: body
+      type: word
+      words:
+        - modules/appagebuilder

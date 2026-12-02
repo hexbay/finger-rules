@@ -77,3 +77,11 @@
       type: word
       words:
         - com_simplemembership
+
+# Source: https://github.com/Octopoos/SEBLOD/blob/HEAD/libraries/cck/rendering/rendering.php
+- name: seblod
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /media/cck/css/cck.css

@@ -106,3 +106,18 @@
       type: word
       words:
         - "CDGServer3/"
+
+# Source: Cloudmap HTTP identity metadata: esafenet_noticeajax_sqli
+# Canonical Cloudmap key; related existing rule: cdg
+- name: electronic_document_security_management_system
+  vendor: esafenet
+  matchers-condition: and
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 电子文档安全管理系统
+    - part: body
+      type: word
+      words:
+        - CDGServer3/

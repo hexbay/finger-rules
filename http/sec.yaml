@@ -203,3 +203,29 @@
       type: word
       words:
         - anubis_challenge
+
+# Source: Cloudmap HTTP identity metadata: cve_2025_26793
+- name: freedom
+  matchers:
+    - part: title
+      type: word
+      words:
+        - FREEDOM Administration
+
+# Source: Cloudmap HTTP identity metadata: kingsoft_vgm_lfi
+- name: kingsoft_vgm
+  vendor: kingsoft
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 金山VGM防毒墙
+
+# Source: Cloudmap HTTP identity metadata: cve_2023_6329
+- name: idsecure
+  vendor: controlid
+  matchers:
+    - part: body
+      type: word
+      words:
+        - iDSecure

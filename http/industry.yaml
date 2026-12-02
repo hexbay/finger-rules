@@ -131,3 +131,12 @@
       type: word
       words:
         - "Doc/WebLogin.asp"
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_8752
+- name: webiq
+  vendor: webiq
+  matchers:
+    - part: title
+      type: word
+      words:
+        - WebIQ

@@ -17,3 +17,12 @@
       type: word
       words:
         - "-1105083093"
+
+# Source: https://docs.redhat.com/en/documentation/red_hat_jboss_enterprise_application_platform/5/html/getting_started_guide/the_jboss_server_overview-the_jboss_eap_console_pages
+- name: jboss_enterprise_application_platform
+  vendor: redhat
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Welcome to JBoss EAP

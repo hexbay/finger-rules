@@ -1878,3 +1878,44 @@
       type: word
       words:
         - DIAFAN.CMS
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_24127, cve_2026_53468
+- name: typemill
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /typemill
+
+# Source: Cloudmap HTTP identity metadata: cve_2023_34545
+- name: csz_cms
+  matchers:
+    - part: body
+      type: word
+      words:
+        - CSZ CMS
+
+# Source: https://github.com/typecho/typecho/blob/HEAD/var/Widget/Archive.php ; https://github.com/typecho/typecho/blob/HEAD/install.php
+- name: typecho
+  matchers:
+    - part: body
+      type: word
+      words:
+        - '<meta name="generator" content="Typecho '
+
+# Source: Cloudmap HTTP identity metadata: cve_2025_47916, cve_2024_30163
+- name: invisioncommunity
+  vendor: invisioncommunity
+  matchers:
+    - part: headers.set-cookie
+      type: word
+      words:
+        - ips4_
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_11587
+- name: idccms
+  matchers:
+    - part: title
+      type: word
+      words:
+        - idcCMS

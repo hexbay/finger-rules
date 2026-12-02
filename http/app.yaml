@@ -7443,3 +7443,251 @@
       type: word
       words:
         - github.com/orhun/rustypaste
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_29178
+- name: lemmy
+  matchers:
+    - part: body
+      type: word
+      words:
+        - window.isoData
+        - site_res
+      condition: and
+
+# Source: Cloudmap HTTP identity metadata: mealie_default_login
+- name: mealie
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Mealie
+
+# Source: Cloudmap HTTP identity metadata: gotify_default_login
+- name: gotify
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Gotify
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_45140
+# Canonical Cloudmap key; related existing rule: Chamilo
+- name: chamilo_lms
+  vendor: chamilo
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Chamilo
+    - part: headers.x-powered-by
+      type: word
+      words:
+        - Chamilo
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_115574
+- name: zulip
+  matchers:
+    - part: body
+      type: word
+      words:
+        - zulip
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_119757
+- name: btcpay_server
+  matchers:
+    - part: title
+      type: word
+      words:
+        - BTCPay Server
+
+# Source: Cloudmap HTTP identity metadata: wallabag_default_login
+- name: wallabag
+  matchers:
+    - part: title
+      type: word
+      words:
+        - wallabag
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_105134
+- name: ahsaycbs
+  matchers:
+    - part: body
+      type: word
+      words:
+        - AhsayCBS
+
+# Source: https://github.com/icret/EasyImages2.0/blob/HEAD/app/header.php
+- name: easyimage
+  matchers:
+    - part: body
+      type: word
+      words:
+        - content="Icret EasyImage2.0"
+
+# Source: Cloudmap HTTP identity metadata: openmrs_default_login, cve_2018_19276
+- name: openmrs
+  vendor: openmrs
+  matchers:
+    - part: body
+      type: word
+      words:
+        - OpenMRS
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_32609
+- name: glances
+  vendor: nicolargo
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Glances
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_102489
+- name: zammad
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Zammad
+        - zammad helpdesk
+
+# Source: https://github.com/transmission/transmission/blob/HEAD/web/public_html/index.html
+- name: transmission
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Transmission Web Interface
+
+# Source: https://github.com/mockoon/mockoon/blob/HEAD/packages/commons-server/src/libs/server/server.ts
+- name: mockoon
+  vendor: mockoon
+  matchers:
+    - part: header
+      type: word
+      words:
+        - 'x-mockoon-route-uuid:'
+
+# Source: Cloudmap HTTP identity metadata: komga_installer
+- name: komga
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Komga
+
+# Source: Cloudmap HTTP identity metadata: shaarli_installer
+- name: shaarli
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Shaarli
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_34400
+- name: alerta
+  vendor: alerta_project
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Alerta API
+
+# Source: https://github.com/fccview/jotty/blob/HEAD/app/layout.tsx
+- name: jotty
+  matchers:
+    - part: body
+      type: word
+      words:
+        - class="jotty-body"
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_80462, cve_2025_8868
+# Canonical Cloudmap key; related existing rule: Chef-Automate
+- name: automate
+  vendor: chef
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Chef Automate
+
+# Source: Cloudmap HTTP identity metadata: matomo_installer, piwik_unauthenticated_access
+# Canonical Cloudmap key; related existing rule: Piwik
+- name: matomo
+  vendor: matomo
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Matomo
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_9487, ghe_encrypt_saml
+# Canonical Cloudmap key; related existing rule: GitHub-Enterprise
+- name: enterprise_server
+  vendor: github
+  matchers:
+    - part: title
+      type: word
+      words:
+        - GitHub Enterprise
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_36675, cve_2024_34982
+- name: lylme_spage
+  vendor: lylme
+  matchers:
+    - part: title
+      type: word
+      words:
+        - LyLme Spage
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_58455
+- name: dockwatch
+  vendor: notifiarr
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Dockwatch
+
+# Source: Cloudmap HTTP identity metadata: saltbo_zpan_installer
+- name: zpan
+  vendor: saltbo
+  matchers:
+    - part: body
+      type: word
+      words:
+        - zpan
+
+# Source: Cloudmap HTTP identity metadata: strongshop_installer
+- name: strongshop
+  vendor: strongshop
+  matchers:
+    - part: title
+      type: word
+      words:
+        - StrongShop
+
+# Source: Cloudmap HTTP identity metadata: cve_2025_45854
+- name: jehc_bpm
+  matchers:
+    - part: body
+      type: word
+      words:
+        - JEHC
+
+# Source: Cloudmap HTTP identity metadata: jaeger_ui_dashboard
+- name: jaeger_ui
+  vendor: jaegertracing
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Jaeger UI
+
+# Source: Cloudmap HTTP identity metadata: interlib_fileread
+- name: interlib
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /interlib/common/

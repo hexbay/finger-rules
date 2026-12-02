@@ -284,3 +284,19 @@
       type: word
       words:
         - /wp-content/plugins/host-webfonts-local/
+
+# Source: Cloudmap HTTP identity metadata: cve_2024_34444
+- name: slider_revolution
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/revslider/
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_10818
+- name: wpforms
+  matchers:
+    - part: body
+      type: word
+      words:
+        - wpforms-uploader

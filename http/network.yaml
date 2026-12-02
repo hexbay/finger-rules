@@ -177,3 +177,44 @@
       type: word
       words:
         - "SoftEther VPN Server"
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_62253, cve_2026_62252
+- name: sipcapture_homer
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Homer v11
+
+# Source: Cloudmap HTTP identity metadata: cve_2025_71284, sanhui_smg_file_read
+# Canonical Cloudmap key; related existing rule: Synway-SMG
+- name: synway_smg_gateway
+  vendor: synway
+  matchers-condition: and
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Gateway Management
+        - 网关管理软件
+    - part: body
+      type: word
+      words:
+        - text ml10 mr20
+
+# Source: Cloudmap HTTP identity metadata: smokeping_grapher
+- name: smokeping
+  vendor: smokeping
+  matchers:
+    - part: title
+      type: word
+      words:
+        - SmokePing Latency Page for Network Latency Grapher
+
+# Source: Cloudmap HTTP identity metadata: mobiproxy_dashboard
+- name: mobiproxy
+  matchers:
+    - part: title
+      type: word
+      words:
+        - MobiProxy

@@ -82,3 +82,12 @@
       type: word
   vendor: RainLoop
   name: RainLoop
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_127027, poste_io_installer
+- name: poste.io
+  vendor: analogic
+  matchers:
+    - part: body
+      type: word
+      words:
+        - poste.io

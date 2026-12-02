@@ -706,3 +706,26 @@
       type: word
       words:
         - "GeoHttpServer"
+
+# Source: Cloudmap HTTP identity metadata: cve_2026_97359
+# Canonical Cloudmap key; related existing rule: Rejetto-HttpFileServer
+- name: http_file_server
+  vendor: rejetto
+  matchers:
+    - part: headers.set-cookie
+      type: word
+      words:
+        - HFS_SID_
+    - part: body
+      type: word
+      words:
+        - HttpFileServer
+
+# Source: Cloudmap HTTP identity metadata: accueil_wampserver
+- name: wampserver
+  vendor: wampserver
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Accueil WAMPSERVER

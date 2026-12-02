@@ -54,3 +54,12 @@
       type: word
       words:
         - "DELL DPI Remote Power Management"
+
+# Source: Cloudmap HTTP identity metadata: cve_2018_1217
+- name: emc_avamar
+  vendor: dell
+  matchers:
+    - part: title
+      type: word
+      words:
+        - AVAMAR
