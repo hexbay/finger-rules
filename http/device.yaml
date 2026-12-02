@@ -163,3 +163,11 @@
       type: word
       words:
         - "ESPHome Device Builder"
+
+# HTTP identity metadata: Cloudmap intelligence 19986
+- name: polycom_web_configuration_utility
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Polycom Web Configuration Utility

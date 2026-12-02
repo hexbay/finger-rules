@@ -50,3 +50,11 @@
       type: word
       words:
         - "Web Image Monitor"
+
+# HTTP identity metadata: Cloudmap intelligence 20000
+- name: xerox_altalink
+  matchers:
+    - part: body
+      type: word
+      words:
+        - AltaLink

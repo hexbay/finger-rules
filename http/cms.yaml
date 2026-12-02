@@ -1862,3 +1862,19 @@
       type: word
       words:
         - "MacCms"
+
+# HTTP identity metadata: Cloudmap intelligence 19640
+- name: craftercms
+  matchers:
+    - part: headers.x-powered-by
+      type: word
+      words:
+        - Crafter CMS
+
+# HTTP identity metadata: Cloudmap intelligence 20032
+- name: diafan_cms
+  matchers:
+    - part: body
+      type: word
+      words:
+        - DIAFAN.CMS

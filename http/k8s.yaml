@@ -35,3 +35,11 @@
       type: word
       words:
         - "NeuVector"
+
+# HTTP identity metadata: Cloudmap intelligence 19982
+- name: kuboard
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kuboard

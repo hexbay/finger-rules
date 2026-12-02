@@ -480,3 +480,11 @@
       part: title
       words:
         - "reolink"
+
+# HTTP identity metadata: Cloudmap intelligence 20005, 20018
+- name: kerberos_io_agent
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kerberos Agent

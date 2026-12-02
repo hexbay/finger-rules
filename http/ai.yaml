@@ -108,3 +108,51 @@
       type: word
       words:
         - "bifrost-shell"
+
+# Source: https://github.com/Arize-ai/phoenix/blob/main/src/phoenix/server/templates/index.html
+- name: arize_phoenix
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Arize Phoenix
+
+# HTTP identity metadata: Cloudmap intelligence 19776
+- name: dialoqbase
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Dialoqbase
+
+# HTTP identity metadata: Cloudmap intelligence 19863
+- name: obot
+  matchers:
+    - part: body
+      type: word
+      words:
+        - nanobotdark
+
+# HTTP identity metadata: Cloudmap intelligence 19874
+- name: praisonai_platform
+  matchers:
+    - part: title
+      type: word
+      words:
+        - PraisonAI Platform
+
+# Source: https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/config.py
+- name: monailabel
+  matchers:
+    - part: title
+      type: word
+      words:
+        - MONAILabel
+
+# Source: https://github.com/1Panel-dev/MaxKB/blob/v2/ui/env/.env
+- name: maxkb
+  matchers:
+    - part: title
+      type: word
+      words:
+        - MaxKB

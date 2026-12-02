@@ -17,3 +17,11 @@
       type: word
       words:
         - '{"message":"page not found"}'
+
+# HTTP identity metadata: Cloudmap intelligence 19765, 19997
+- name: xen_orchestra
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Xen Orchestra

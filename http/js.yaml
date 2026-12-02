@@ -126,3 +126,11 @@
       words:
         - "/@@/devScripts.js"
         - "/umi.js"
+
+# HTTP identity metadata: Cloudmap intelligence 19623, 19624
+- name: krpano
+  matchers:
+    - part: body
+      type: word
+      words:
+        - embedpano

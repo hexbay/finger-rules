@@ -132,3 +132,155 @@
       type: word
       words:
         - /wp-content/plugins/coming-soon/
+
+# HTTP identity metadata: Cloudmap intelligence 19665, 19698
+- name: ultimate_security_for_woocommerce
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/ultimate-security-for-woocommerce/
+
+# HTTP identity metadata: Cloudmap intelligence 19678
+# Product: https://wordpress.org/plugins/file-manager-advanced/
+- name: file_manager_advanced
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/file-manager-advanced/
+
+# HTTP identity metadata: Cloudmap intelligence 19745
+# Product: https://wordpress.org/plugins/local-sync/
+- name: local_sync
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/local-sync/
+
+# HTTP identity metadata: Cloudmap intelligence 19747
+- name: king_addons
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /plugins/king-addons/
+
+# HTTP identity metadata: Cloudmap intelligence 19753
+# Product: https://wordpress.org/plugins/miniorange-oauth-20-server/
+- name: miniorange_oauth_20_server
+  matchers:
+    - part: body
+      type: word
+      words:
+        - miniorange-oauth-20-server
+
+# HTTP identity metadata: Cloudmap intelligence 19766
+- name: funnelkit_stripe_woo_payment_gateway
+  matchers:
+    - part: body
+      type: word
+      words:
+        - funnelkit-stripe-woo-payment-gateway
+
+# HTTP identity metadata: Cloudmap intelligence 19786
+# Product: https://wordpress.org/plugins/directorypress/
+- name: directorypress
+  matchers:
+    - part: body
+      type: word
+      words:
+        - directorypress
+
+# HTTP identity metadata: Cloudmap intelligence 19788
+- name: serbian_transliteration
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/serbian-transliteration/
+
+# HTTP identity metadata: Cloudmap intelligence 19801
+- name: wp_libre_form
+  matchers:
+    - part: body
+      type: word
+      words:
+        - wp-libre-form
+
+# HTTP identity metadata: Cloudmap intelligence 19806
+- name: mage_eventpress
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/mage-eventpress/
+
+# HTTP identity metadata: Cloudmap intelligence 19855
+- name: eventprime_event_calendar_management
+  matchers:
+    - part: body
+      type: word
+      words:
+        - eventprime-event-calendar-management
+
+# HTTP identity metadata: Cloudmap intelligence 19871, 19944
+- name: drag_and_drop_file_upload_for_elementor_forms
+  matchers:
+    - part: body
+      type: word
+      words:
+        - drag-and-drop-file-upload-for-elementor-forms
+
+# HTTP identity metadata: Cloudmap intelligence 19872
+# Product: https://wordpress.org/plugins/postie/
+- name: postie
+  matchers:
+    - part: body
+      type: word
+      words:
+        - wp-content/plugins/postie
+
+# HTTP identity metadata: Cloudmap intelligence 19876
+- name: quotes_llama
+  matchers:
+    - part: body
+      type: word
+      words:
+        - wp-content/plugins/quotes-llama/
+
+# HTTP identity metadata: Cloudmap intelligence 19878
+# Product: https://wordpress.org/plugins/file-manager/
+- name: bit_file_manager
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/file-manager/
+
+# HTTP identity metadata: Cloudmap intelligence 19894
+# Product: https://wordpress.org/plugins/wp-ticket/
+- name: wp_ticket
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/wp-ticket
+
+# HTTP identity metadata: Cloudmap intelligence 19898
+# Product: https://wordpress.org/plugins/check-email/
+- name: check_email
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/check-email/
+
+# HTTP identity metadata: Cloudmap intelligence 19934
+- name: host_webfonts_local
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /wp-content/plugins/host-webfonts-local/

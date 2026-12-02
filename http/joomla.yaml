@@ -69,3 +69,11 @@
       type: word
       words:
         - 'com_icagenda'
+
+# HTTP identity metadata: Cloudmap intelligence 19737
+- name: ordasoft_simple_membership
+  matchers:
+    - part: body
+      type: word
+      words:
+        - com_simplemembership

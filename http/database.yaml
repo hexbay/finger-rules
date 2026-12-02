@@ -71,3 +71,19 @@
       type: word
       words:
         - "ArangoDB Web Interface"
+
+# Source: https://github.com/GreptimeTeam/dashboard/blob/main/index.html
+- name: greptimedb
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Greptime
+
+# HTTP identity metadata: Cloudmap intelligence 20019
+- name: pgweb
+  matchers:
+    - part: title
+      type: word
+      words:
+        - pgweb

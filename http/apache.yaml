@@ -438,3 +438,35 @@
       type: word
       words:
         - "Gravitino"
+
+# HTTP identity metadata: Cloudmap intelligence 19676
+- name: apache_axis1
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Apache Axis
+
+# Source: https://github.com/apache/brpc/blob/master/src/brpc/builtin/index_service.cpp
+- name: apache_brpc
+  matchers:
+    - part: body
+      type: word
+      words:
+        - https://github.com/apache/brpc
+
+# HTTP identity metadata: Cloudmap intelligence 19990
+- name: apache_amoro
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Apache Amoro
+
+# HTTP identity metadata: Cloudmap intelligence 19993
+- name: apache_seata
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Seata

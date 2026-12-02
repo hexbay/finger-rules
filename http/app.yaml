@@ -7151,3 +7151,295 @@
       type: word
       words:
         - 'Dinky'
+
+# Source: https://github.com/exacaster/lighter/blob/master/frontend/index.html
+- name: lighter
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Lighter
+
+# Source: https://github.com/PrefectHQ/prefect/blob/main/ui-v2/index.html
+- name: prefect
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Prefect Server
+
+# HTTP identity metadata: Cloudmap intelligence 19643
+- name: onlyoffice_document_server
+  matchers:
+    - part: body
+      type: word
+      words:
+        - ONLYOFFICE Docs
+
+# HTTP identity metadata: Cloudmap intelligence 19648, 19768
+- name: opendcim
+  matchers:
+    - part: title
+      type: word
+      words:
+        - openDCIM
+
+# Source: https://github.com/yuzutech/kroki/blob/main/server/src/main/resources/web/hello.html
+- name: kroki
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kroki
+
+# HTTP identity metadata: Cloudmap intelligence 19666
+- name: kolibri_learning_platform
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kolibri
+
+# HTTP identity metadata: Cloudmap intelligence 19723
+- name: mljar_mercury
+  matchers:
+    - part: body
+      type: word
+      words:
+        - --mercury-text-color
+
+# HTTP identity metadata: Cloudmap intelligence 19763
+- name: danmu_api
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 弹幕api
+
+# Source: https://github.com/rajnandan1/kener/blob/main/src/lib/server/db/seedSiteData.ts
+- name: kener
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kener - Open source status page system
+
+# Source: https://github.com/Openpanel-dev/openpanel/blob/main/apps/start/src/routes/__root.tsx
+- name: openpanel_analytics
+  matchers:
+    - part: title
+      type: word
+      words:
+        - OpenPanel.dev
+
+# HTTP identity metadata: Cloudmap intelligence 19787, 19834, 19837, 19875
+- name: semantic_mediawiki
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Powered by Semantic MediaWiki
+
+# HTTP identity metadata: Cloudmap intelligence 19830
+- name: docker_proxy_hubcmdui
+  matchers:
+    - part: body
+      type: word
+      words:
+        - hubcmdui
+
+# HTTP identity metadata: Cloudmap intelligence 19833
+- name: podinfo
+  matchers:
+    - part: body
+      type: word
+      words:
+        - stefanprodan/podinfo
+
+# HTTP identity metadata: Cloudmap intelligence 19840
+- name: collabora_richdocumentscode
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /apps/richdocumentscode/
+
+# HTTP identity metadata: Cloudmap intelligence 19851
+- name: dragonflyoss_manager
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Dragonfly console is the front-end console of dragonfly
+
+# HTTP identity metadata: Cloudmap intelligence 19853
+- name: jpom
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Jpom
+
+# Source: https://github.com/ioBroker/ioBroker.lovelace/blob/master/hass_frontend/index.html
+- name: iobroker_lovelace
+  matchers:
+    - part: body
+      type: word
+      words:
+        - <title>ioBroker</title>
+        - <home-assistant>
+      condition: and
+
+# HTTP identity metadata: Cloudmap intelligence 19860
+- name: mirasvit_cachewarmer
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Mirasvit_CacheWarmer
+
+# HTTP identity metadata: Cloudmap intelligence 19865
+- name: ruoyi_vue_pro
+  matchers:
+    - part: body
+      type: word
+      words:
+        - ruoyi-vue-pro
+
+# Source: https://github.com/knowns-dev/knowns/blob/main/ui/src/index.html
+- name: knowns
+  matchers:
+    - part: body
+      type: word
+      words:
+        - <title>Knowns</title>
+
+# HTTP identity metadata: Cloudmap intelligence 19896
+- name: daptin
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Daptin
+
+# HTTP identity metadata: Cloudmap intelligence 19905
+- name: ape_volo_admin
+  matchers:
+    - part: body
+      type: word
+      words:
+        - ape-volo-admin
+
+# HTTP identity metadata: Cloudmap intelligence 19941, 20031
+- name: starnet_fastx
+  matchers:
+    - part: title
+      type: word
+      words:
+        - FastX
+
+# HTTP identity metadata: Cloudmap intelligence 19943
+- name: lakefs
+  matchers:
+    - part: title
+      type: word
+      words:
+        - lakeFS
+
+# HTTP identity metadata: Cloudmap intelligence 19954
+- name: smanga
+  matchers:
+    - part: body
+      type: word
+      words:
+        - We're sorry but smanga
+
+# Source: https://github.com/janeczku/calibre-web/blob/master/cps/config_sql.py
+- name: calibre_web
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Calibre-Web
+
+# HTTP identity metadata: Cloudmap intelligence 19998
+- name: fiware_keyrock
+  matchers:
+    - part: body
+      type: word
+      words:
+        - IdM Keyrock
+
+# HTTP identity metadata: Cloudmap intelligence 19999
+- name: anylogic_team_license_server
+  matchers:
+    - part: body
+      type: word
+      words:
+        - AnyLogic Team License Server
+
+# Source: https://github.com/sensu/web/blob/master/src/lib/static/index.html
+- name: sensu_go
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Sensu
+
+# HTTP identity metadata: Cloudmap intelligence 20009
+- name: confluent_schema_registry
+  matchers:
+    - part: headers.content-type
+      type: word
+      words:
+        - application/vnd.schemaregistry.v1+json
+
+# HTTP identity metadata: Cloudmap intelligence 20011
+- name: project_nessie
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Nessie
+
+# Source: https://github.com/Apicurio/apicurio-registry/blob/main/ui/ui-app/index.html
+- name: apicurio_registry
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Apicurio Registry
+
+# Source: https://github.com/unitycatalog/unitycatalog/blob/main/ui-new/web/index.html
+- name: unity_catalog
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Unity Catalog
+
+# Source: https://github.com/MauriceNino/dashdot/blob/main/apps/view/index.html
+- name: dashdot
+  matchers:
+    - part: body
+      type: word
+      words:
+        - <title>dash.</title>
+        - initial-scale=0.8
+      condition: and
+
+# Source: https://github.com/cloudcmd/gritty/blob/master/index.html
+- name: gritty
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Gritty
+
+# Source: https://github.com/orhun/rustypaste/blob/master/Cargo.toml
+- name: rustypaste_orhun
+  matchers:
+    - part: headers.location
+      type: word
+      words:
+        - github.com/orhun/rustypaste
