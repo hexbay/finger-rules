@@ -7079,3 +7079,75 @@
     words:
       - "Please go to the site settings and put the domain name in the Domain tab"
   name: tilda
+
+# Source: https://github.com/maziggy/bambuddy/blob/main/frontend/index.html
+- name: bambuddy
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'Bambuddy'
+
+# Source: https://github.com/openobserve/openobserve/blob/main/web/index.html
+- name: openobserve
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'OpenObserve'
+
+# Source: https://github.com/AlexxIT/go2rtc/blob/master/www/index.html
+- name: go2rtc
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'go2rtc'
+
+# Source: https://github.com/ananthakumaran/paisa/blob/master/src/app.html
+- name: paisa
+  matchers:
+    - part: body
+      type: word
+      words:
+        - 'Paisa is an open source personal finance manager.'
+
+# Source: https://github.com/perses/perses/blob/main/ui/app/index.html
+- name: perses
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'Perses'
+
+# Source: https://github.com/gameyfin/gameyfin/blob/main/app/src/main/frontend/index.html
+- name: gameyfin
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'Gameyfin'
+
+# Source: https://github.com/ansibleforms/ansibleforms/blob/main/client/index.html
+- name: ansibleforms
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'AnsibleForms'
+
+# Source: https://github.com/DataRecce/recce/blob/main/js/app/layout.tsx
+- name: recce
+  matchers:
+    - part: body
+      type: word
+      words:
+        - 'Recce: Data validation toolkit for comprehensive PR review'
+
+# Source: https://github.com/DataLinkDC/dinky/blob/dev/dinky-web/config/config.ts
+- name: dinky
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'Dinky'

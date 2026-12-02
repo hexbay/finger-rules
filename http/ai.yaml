@@ -1,4 +1,13 @@
 # 产品类型：人工智能应用平台，包括大模型编排、推理服务和生成式 AI 工具。
+
+# Source: https://github.com/zhimaAi/chatwiki/blob/main/front-end/chat-ai-admin-vue/index.html
+- name: chatwiki
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'ChatWiki'
+
 - name: Flowise
   matchers:
     - part: icon_hash
