@@ -19,3 +19,13 @@
       type: word
       words:
         - "DigiCert"
+
+# Certificate identity metadata: emudhra-compromised-ca (Cloudmap intelligence 19556)
+# Identifies the CA; affected intermediates are checked by the vulnerability template.
+- name: emudhra
+  vendor: emudhra
+  matchers:
+    - part: cert
+      type: word
+      words:
+        - eMudhra

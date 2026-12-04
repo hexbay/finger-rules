@@ -488,3 +488,13 @@
       type: word
       words:
         - Kerberos Agent
+
+# HTTP identity metadata: gw-security-camera-default-login (Cloudmap intelligence 19975)
+# Camera family identity from the template dork; does not identify a specific model.
+- name: gwsecurity_ip_camera
+  vendor: gwsecurity
+  matchers:
+    - part: body
+      type: word
+      words:
+        - GW Security

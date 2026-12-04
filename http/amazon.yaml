@@ -148,3 +148,12 @@
       type: word
       words:
         - /assets/loom_favicon.png
+
+# HTTP identity: aws-xray-application; intelligence 3037
+# Identifies the sample web application, not AWS X-Ray service instances.
+- name: aws_xray_sample_application
+  matchers:
+    - part: title
+      type: word
+      words:
+        - AWS X-Ray Sample Application

@@ -171,3 +171,79 @@
       type: word
       words:
         - Polycom Web Configuration Utility
+
+# HTTP identity: symetrix-default-login; intelligence 19978
+- name: symetrix_voip_interface
+  vendor: symetrix
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Symetrix
+        - VoIP Interface
+      condition: and
+
+# HTTP identity: schneider-electric-default-login; intelligence 19987
+- name: apc_ups_management_card
+  matchers:
+    - part: title
+      type: word
+      words:
+        - APC | Log On
+
+# HTTP identity: ampguard-wifi-setup; intelligence 2974
+- name: ampguard
+  matchers:
+    - part: title
+      type: word
+      words:
+        - AmpGuard wifi setup
+
+# HTTP identity: grandstream-device-configuration; intelligence 2978
+- name: grandstream
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Grandstream Device Configuration
+
+# HTTP identity: homeworks-illumination; intelligence 2979
+- name: homeworks_illumination_web_keypad
+  vendor: lutron
+  matchers:
+    - part: body
+      type: word
+      words:
+        - HomeWorks Illumination Web Keypad
+
+# HTTP identity: pqube-power-analyzers; intelligence 2986
+- name: pqube_3
+  matchers:
+    - part: title
+      type: word
+      words:
+        - PQube 3
+
+# HTTP identity: linktap-gateway-exposure; intelligence 3120
+- name: linktap_gateway
+  matchers:
+    - part: title
+      type: word
+      words:
+        - LinkTap Gateway
+
+# HTTP identity: encompass-cm1-homepage; intelligence 17456
+- name: encompass_cm1
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Encompass CM1 Home Page
+
+# HTTP identity: envision-gateway; intelligence 17492
+- name: envision_gateway
+  matchers:
+    - part: title
+      type: word
+      words:
+        - EnvisionGateway

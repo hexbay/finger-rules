@@ -140,3 +140,47 @@
       type: word
       words:
         - WebIQ
+
+# HTTP identity: CVE-2026-124002; intelligence 19839
+# Official Copeland documents establish the Dixell/Emerson XWEB EVO identity; no new vendor-specific duplicate.
+- name: emerson_xweb_evo
+  matchers-condition: and
+  matchers:
+    - part: title
+      type: word
+      words:
+        - XWEB
+    - part: body
+      type: word
+      words:
+        - XWEB EVO Client
+
+# HTTP identity: v2x-control; intelligence 3225
+- name: v2x_control
+  matchers-condition: and
+  matchers:
+    - part: title
+      type: word
+      words:
+        - V2X control
+    - part: body
+      type: word
+      words:
+        - Chemtronics
+
+# HTTP identity: carel-plantvisor-panel; intelligence 11701
+- name: carelplantvisor
+  matchers:
+    - part: title
+      type: word
+      words:
+        - CAREL Pl@ntVisor
+
+# HTTP identity: phoenix-contact-charx-api; intelligence 17451
+# CHARX family only; not a particular SEC-3XXX model.
+- name: phoenix_contact_charx
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Phoenix Contact - CHARX

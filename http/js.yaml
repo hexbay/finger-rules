@@ -134,3 +134,76 @@
       type: word
       words:
         - embedpano
+
+# HTTP identity: redoc-api-docs; intelligence 17445
+# Documentation renderer identity; does not identify the backend API framework.
+- name: redoc
+  matchers:
+    - part: body
+      type: word
+      words:
+        - redoc.standalone.js
+
+# HTTP identity: apollo-sandbox-ui-exposed; intelligence 16851
+# Imported HTTP body dork is available although the full template endpoint returned empty content.
+- name: apollo_sandbox
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Apollo Sandbox
+
+# HTTP identity: bun-lock; intelligence 2689
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: bun
+  matchers:
+    - part: body
+      type: word
+      words:
+        - bun.lockb
+
+# HTTP identity: pnpm-lock; intelligence 2745
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: pnpm
+  matchers:
+    - part: body
+      type: word
+      words:
+        - pnpm-lock.yaml
+
+# HTTP identity: sass-lint; intelligence 2754
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: sass_lint
+  matchers:
+    - part: body
+      type: word
+      words:
+        - sass-lint.yml
+
+# HTTP identity: prettier-ignore-disclosure; intelligence 17249
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: prettier
+  matchers:
+    - part: body
+      type: word
+      words:
+        - .prettierignore
+
+# HTTP identity: webpack-config; intelligence 17407
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: webpack
+  vendor: webpack.js
+  matchers:
+    - part: body
+      type: word
+      words:
+        - webpack.config.js
+
+# HTTP identity: rollup-js-config; intelligence 17419
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: rollup
+  matchers:
+    - part: body
+      type: word
+      words:
+        - rollup.config.js

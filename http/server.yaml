@@ -729,3 +729,19 @@
       type: word
       words:
         - Accueil WAMPSERVER
+
+# HTTP identity: event-debug-server-status; intelligence 2790
+- name: event_debug_server
+  matchers:
+    - part: body
+      type: word
+      words:
+        - <h1>Event Debug Server Status</h1>
+
+# HTTP identity: ffserver-status; intelligence 9744
+- name: ffserver
+  matchers:
+    - part: title
+      type: word
+      words:
+        - ffserver Status

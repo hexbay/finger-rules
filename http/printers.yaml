@@ -58,3 +58,12 @@
       type: word
       words:
         - AltaLink
+
+# HTTP identity: zebra-web-default-login; intelligence 19996
+# Print-server family as declared by template metadata; no printer model inference.
+- name: zebranet_printserver
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Zebra Technologies

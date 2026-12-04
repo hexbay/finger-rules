@@ -25,3 +25,12 @@
       type: word
       words:
         - Xen Orchestra
+
+# HTTP identity: vagrantfile-exposure; intelligence 2771
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: vagrant
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Vagrantfile

@@ -1919,3 +1919,27 @@
       type: word
       words:
         - idcCMS
+
+# HTTP identity: magnolia-installer; intelligence 3346
+- name: magnolia_cms
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Magnolia Installation
+
+# HTTP identity: bsphp-info; intelligence 4098
+- name: bsphp网络验证系统
+  matchers:
+    - part: title
+      type: word
+      words:
+        - BSPHP
+
+# HTTP identity: bitrix-log-file-disclosure, bitrix-fpd; intelligence 17054, 17301
+- name: bitrix_site_manager
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /bitrix/modules/

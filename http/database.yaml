@@ -113,3 +113,11 @@
       type: word
       words:
         - QuestDB · Console
+
+# HTTP identity: android-debug-database-exposed; intelligence 3023
+- name: android_debug_database
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Android Debug Database

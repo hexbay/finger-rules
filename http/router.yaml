@@ -522,3 +522,13 @@
       type: word
       words:
         - "Neterbit NW-431F"
+
+# HTTP identity: engenius-default-login; intelligence 19980
+# Template-declared AP family; not a specific router, switch or mesh model.
+- name: engenius_product
+  vendor: engeniustech
+  matchers:
+    - part: body
+      type: word
+      words:
+        - EnGenius

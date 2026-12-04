@@ -20,3 +20,15 @@
       type: word
       words:
         - "PDNU"
+
+# HTTP identity: cyber-power-ups-default-login; intelligence 20006
+# Management-card login signature; does not reuse PowerPanel or PDNU product identity.
+- name: cyberpower_remote_management_card
+  vendor: cyberpower
+  matchers:
+    - part: body
+      type: word
+      words:
+        - CyberPower
+        - login_pass.cgi
+      condition: and

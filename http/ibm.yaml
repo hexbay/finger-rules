@@ -110,3 +110,30 @@
       - Lotus-Domino
     type: word
   name: lotus_domino
+
+# HTTP identity: ibm-dcbc-default-login; intelligence 8161
+- name: ibm_decision_center
+  vendor: ibm
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Decision Center | Business Console
+
+# HTTP identity: ibm-dsc-default-login; intelligence 8163
+- name: ibm_rule_execution_server
+  vendor: ibm
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Rule Execution Server
+
+# HTTP identity: ibm-security-verify-default-login; intelligence 16096
+- name: ibm_security_verify_access
+  vendor: ibm
+  matchers:
+    - part: title
+      type: word
+      words:
+        - IBM Security Verify Access

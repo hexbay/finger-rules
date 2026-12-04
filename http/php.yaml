@@ -176,3 +176,58 @@
       type: word
       words:
         - "MineAdmin"
+
+# HTTP identity: phinx-config; intelligence 6387
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: phinx
+  matchers:
+    - part: body
+      type: word
+      words:
+        - phinx.yml
+
+# HTTP identity: phpcs-config; intelligence 17387
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: php_codesniffer
+  matchers:
+    - part: body
+      type: word
+      words:
+        - phpcs.xml
+
+# HTTP identity: psalm-config; intelligence 17395
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: psalm
+  matchers:
+    - part: body
+      type: word
+      words:
+        - psalm.xml
+
+# HTTP identity: codeception-config; intelligence 17412
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: codeception
+  vendor: codeception
+  matchers:
+    - part: body
+      type: word
+      words:
+        - codeception.yml
+
+# HTTP identity: phpstan-config; intelligence 17417
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: phpstan
+  matchers:
+    - part: body
+      type: word
+      words:
+        - phpstan.neon
+
+# HTTP identity: phpci-yml; intelligence 17060
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: phpci
+  matchers:
+    - part: body
+      type: word
+      words:
+        - phpci.yml

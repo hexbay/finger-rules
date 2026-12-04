@@ -21,3 +21,29 @@
       type: word
       words:
         - modules/appagebuilder
+
+# HTTP identity: CVE-2023-27847; intelligence 12141
+- name: xipblog
+  matchers:
+    - part: body
+      type: word
+      words:
+        - /xipblog
+
+# HTTP identity: CVE-2023-27638; intelligence 16368
+- name: tshirtecommerce
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Prestashop
+        - tshirtecommerce
+      condition: and
+
+# HTTP identity: CVE-2023-30194; intelligence 16994
+- name: posstaticfooter
+  matchers:
+    - part: body
+      type: word
+      words:
+        - posstaticfooter

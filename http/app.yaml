@@ -7691,3 +7691,188 @@
       type: word
       words:
         - /interlib/common/
+
+# HTTP identity: CVE-2026-40293; intelligence 19701
+# Use the explicit template header dork, rather than requiring a public HTML dashboard.
+- name: openfga
+  vendor: openfga
+  matchers:
+    - part: header
+      type: word
+      words:
+        - openfga
+
+# HTTP identity: CVE-2026-77318; intelligence 19815
+# Exact MCP server package identity from template dork; not inferred from Jupyter branding.
+- name: jupyter_mcp_server
+  vendor: datalayer
+  matchers:
+    - part: body
+      type: word
+      words:
+        - jupyter-mcp-server
+
+# HTTP identity: collectd-exporter-metrics; intelligence 3056
+- name: collectd_exporter
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Collectd Exporter
+
+# HTTP identity: elastic-hd-dashboard; intelligence 3069
+- name: elastic_hd
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Elastic HD Dashboard
+
+# HTTP identity: exposed-kafdrop; intelligence 3078
+- name: kafdrop
+  matchers:
+    - part: title
+      type: word
+      words:
+        - 'Kafdrop: Broker List'
+
+# HTTP identity: flask-redis-docker; intelligence 3085
+# Identifies this sample UI; does not infer Flask/Redis service vulnerability.
+- name: flask_redis_queue_docker_sample
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Flask + Redis Queue + Docker
+
+# HTTP identity: hivequeue-agent; intelligence 3100
+- name: hivequeue
+  matchers:
+    - part: title
+      type: word
+      words:
+        - HiveQueue Agent
+
+# HTTP identity: lvm-exporter-metrics; intelligence 3122
+- name: lvm_exporter
+  matchers:
+    - part: title
+      type: word
+      words:
+        - LVM Exporter
+
+# HTTP identity: namedprocess-exporter-metrics; intelligence 3132
+- name: named_process_exporter
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Named Process Exporter
+
+# HTTP identity: pa11y-dashboard; intelligence 3142
+- name: pa11y_dashboard
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Pa11y Dashboard
+
+# HTTP identity: postgres-exporter-metrics; intelligence 3153
+- name: postgres_exporter
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Postgres exporter
+
+# HTTP identity: unauth-zwave-mqtt; intelligence 3210
+- name: zwavejs2mqtt
+  matchers:
+    - part: body
+      type: word
+      words:
+        - content="Zwavejs2Mqtt"
+
+# HTTP identity: mcloud-installer; intelligence 3350
+- name: mcloud
+  matchers:
+    - part: title
+      type: word
+      words:
+        - mcloud-installer-web
+
+# HTTP identity: metaview-explorer-installer; intelligence 3351
+- name: metaview_explorer
+  matchers:
+    - part: title
+      type: word
+      words:
+        - MetaView Explorer
+
+# HTTP identity: ariang-debug-console; intelligence 12410
+- name: ariang
+  matchers:
+    - part: body
+      type: word
+      words:
+        - AriaNg Debug Console
+
+# HTTP identity: molgenis-default-login; intelligence 16453
+- name: molgenis
+  matchers:
+    - part: body
+      type: word
+      words:
+        - MOLGENIS
+
+# HTTP identity: kong-manager-exposure; intelligence 16757
+# Distinct from the Kong gateway/API component.
+- name: kong_manager
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kong Manager
+
+# HTTP identity: unauth-munin; intelligence 17170
+- name: munin
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Munin
+
+# HTTP identity: rekognition-image-validation; intelligence 17461
+# Debug web application identity, not the AWS Rekognition service itself.
+- name: rekognition_image_validation_debug_ui
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Rekognition Image Validation Debug UI
+
+# HTTP identity: dynamic-container-host; intelligence 17462
+- name: dynamics_container_host
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Dynamics Container Host
+
+# HTTP identity: dagster-webserver-ui-exposure; intelligence 17501
+- name: dagster
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Dagster
+
+# HTTP identity: cargo-lock-package; intelligence 2690
+# Unique non-secret configuration/artifact token from the template HTTP dork. Does not assert a running service or tool version.
+- name: cargo
+  vendor: rust_lang
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Cargo.lock

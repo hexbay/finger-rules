@@ -53,3 +53,21 @@
       type: word
       words:
         - 'TEN Manager'
+
+# HTTP identity: moleculer-microservices; intelligence 3130
+- name: moleculer_microservices_project
+  matchers:
+    - part: body
+      type: word
+      words:
+        - Moleculer Microservices Project
+        - Service/Action name
+      condition: and
+
+# HTTP identity: unigui-server-monitor-exposure; intelligence 11890
+- name: unigui
+  matchers:
+    - part: title
+      type: word
+      words:
+        - uniGUI

@@ -156,3 +156,23 @@
       type: word
       words:
         - MaxKB
+
+# HTTP identity: CVE-2026-75128; intelligence 19707
+# Exact product-specific API Server title from template metadata; not generic Streamlit branding.
+- name: langchain_chatchat
+  vendor: chatchat_space
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Langchain-Chatchat API Server
+
+# HTTP identity: CVE-2026-116000; intelligence 19720
+# Zylon project identity is supported by template references and https://www.zylon.ai/private-gpt ; do not reuse the PribAI product.
+- name: privategpt_zylon
+  vendor: zylon
+  matchers:
+    - part: title
+      type: word
+      words:
+        - privateGPT
