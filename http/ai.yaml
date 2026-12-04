@@ -176,3 +176,13 @@
       type: word
       words:
         - privateGPT
+
+# Source: https://pypi.org/project/gpustack/2.1.0/ and https://pypi.org/project/gpustack/2.3.1/
+# Both official wheels contain the same gpustack/ui/static/favicon.png.
+- name: gpustack
+  vendor: gpustack
+  matchers:
+    - part: icon_hash
+      type: word
+      words:
+        - "-506327939"
