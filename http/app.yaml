@@ -7876,3 +7876,20 @@
       type: word
       words:
         - Cargo.lock
+
+# Source: https://github.com/madong-code/madong-admin-saas/blob/v5.1.4/public/favicon.ico
+# The same icon ships in v5.1.5 and v5.2.1.
+- name: madong_admin_saas
+  matchers:
+    - part: icon_hash
+      type: word
+      words:
+        - "-1587712980"
+
+# Source: https://pypi.org/project/kedro-viz/12.6.0/ (kedro_viz/html/index.html)
+- name: kedro_viz
+  matchers:
+    - part: title
+      type: word
+      words:
+        - Kedro-Viz
