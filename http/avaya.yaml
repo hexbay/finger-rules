@@ -3,8 +3,10 @@
   matchers:
     - part: body
       type: word
+      condition: and
       words:
-        - "Avaya Aura&reg;&nbsp;Utility Services"
+        - "Avaya Aura"
+        - "Utility Services"
 
 - name: avaya_ip_phone
   vendor: avaya
