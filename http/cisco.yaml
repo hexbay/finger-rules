@@ -240,9 +240,9 @@
 
 - matchers:
     - part: headers.server
+      type: word
       words:
-        - ACE\sXML\sGateway
-      type: regex
+        - "ACE XML Gateway"
   name: Cisco-ACE-XML-Gateway
 
 # Source: Cloudmap HTTP identity metadata: cloudcenter_installer

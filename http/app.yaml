@@ -1794,7 +1794,7 @@
         - "yeswiki-base.css"
 - name: oscommerce
   matchers:
-    - part: headers.ser-cookie
+    - part: headers.set-cookie
       type: word
       words:
         - "osCsid="

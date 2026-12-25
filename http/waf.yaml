@@ -101,9 +101,9 @@
   name: CloudFront
 - matchers:
     - part: header
+      type: word
       words:
-        - Error\sfrom\scloudfront
-      type: regex
+        - "Error from cloudfront"
   name: CloudFront
 - matchers:
     - part: headers.server
@@ -294,8 +294,8 @@
 - matchers:
     - part: headers.set-cookie
       words:
-        - \AX-Mapping-
-      type: regex
+        - X-Mapping-
+      type: word
   name: Stingray-Firewall
 - matchers:
     - part: headers.set-cookie
@@ -407,9 +407,9 @@
   name: ArvanCloud
 - matchers:
     - part: headers.server
+      type: word
       words:
-        - greywizard.*
-      type: regex
+        - greywizard
   name: GreyWizard-Firewall
 - matchers:
     - part: headers.server
@@ -443,9 +443,9 @@
   name: KeyCDN
 - matchers:
     - part: headers.set-cookie
+      type: word
       words:
-        - rbzid=\w+
-      type: regex
+        - rbzid=
   name: Reblaze-Secure-Web-Gateway
 - matchers:
     - part: header
@@ -480,9 +480,9 @@
   name: IBM-DataPower
 - matchers:
     - part: headers.server
+      type: word
       words:
-        - awselb.*
-      type: regex
+        - awselb
   name: AWS-WAF
 - matchers:
     - part: headers.server
