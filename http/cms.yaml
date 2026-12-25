@@ -138,6 +138,14 @@
       words:
         - "Copyright\" content=\"FineCMS"
       condition: and
+    - part: title
+      type: word
+      words:
+        - "finecms公益软件"
+    - part: body
+      type: word
+      words:
+        - "/statics/js/dayrui.js"
 - name: ShowDoc
   matchers:
     - part: title

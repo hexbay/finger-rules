@@ -230,6 +230,10 @@
       words:
         - "NETSurveillance WEB"
         - "Network Surveillance"
+    - part: body
+      type: word
+      words:
+        - "NetSuveillanceWebCookie"
 - name: Instar-Camera
   matchers:
     - part: title
