@@ -52,11 +52,13 @@
 
 - name: 1password-phish
   matchers:
-  - type: word
+  - part: body
+    type: word
     words:
       - 'Password Manager for Families, Enterprise &amp; Business | 1Password'
 - name: cipherSecretKey
   matchers:
-  - type: word
+  - part: body
+    type: word
     words:
       - 'cipherSecretKey'

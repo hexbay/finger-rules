@@ -262,7 +262,7 @@
       words:
         - "NVRsolo"
 - matchers:
-    - part: headers.www_authenticate
+    - part: headers.www-authenticate
       type: word
       words:
         - AXIS

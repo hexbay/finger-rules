@@ -61,7 +61,7 @@
       words:
         - "smtp4dev"
 
-- name: WebMail
+- name: Roundcube-WebMail
   matchers:
     - part: title
       type: word

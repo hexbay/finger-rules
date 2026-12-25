@@ -379,12 +379,6 @@
         - phusion passenger ([\d.]+)
       type: regex
   name: Phusion-Passenger
-- matchers:
-    - part: headers.server
-      words:
-        - RainLoop
-      type: word
-  name: RainLoop
 - name: Beego-Server
   matchers:
     - part: headers.server

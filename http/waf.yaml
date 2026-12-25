@@ -14,12 +14,6 @@
       type: word
   name: Incapsula-WAF
 - matchers:
-    - part: headers.server
-      words:
-        - WAF
-      type: word
-  name: WAF
-- matchers:
     - part: header
       words:
         - "wangzhan.360.cn"
@@ -101,29 +95,16 @@
   name: CloudFront
 - matchers:
     - part: header
-      words:
-        - Error\sfrom\scloudfront
-      type: regex
-  name: CloudFront
-- matchers:
-    - part: headers.server
-      words:
-        - mod_security
       type: word
-  name: mod_security
+      words:
+        - "Error from cloudfront"
+  name: CloudFront
 - matchers:
     - part: headers.server
       words:
         - Barracuda
       type: word
   name: Barracuda-NG-Firewall
-- matchers:
-    - part: headers.server
-      words:
-        - Mod_Security
-      type: word
-  name: mod_security
-
 - matchers:
     - part: header
       words:
@@ -294,8 +275,8 @@
 - matchers:
     - part: headers.set-cookie
       words:
-        - \AX-Mapping-
-      type: regex
+        - X-Mapping-
+      type: word
   name: Stingray-Firewall
 - matchers:
     - part: headers.set-cookie
@@ -407,9 +388,9 @@
   name: ArvanCloud
 - matchers:
     - part: headers.server
+      type: word
       words:
-        - greywizard.*
-      type: regex
+        - greywizard
   name: GreyWizard-Firewall
 - matchers:
     - part: headers.server
@@ -443,9 +424,9 @@
   name: KeyCDN
 - matchers:
     - part: headers.set-cookie
+      type: word
       words:
-        - rbzid=\w+
-      type: regex
+        - rbzid=
   name: Reblaze-Secure-Web-Gateway
 - matchers:
     - part: header
@@ -480,9 +461,9 @@
   name: IBM-DataPower
 - matchers:
     - part: headers.server
+      type: word
       words:
-        - awselb.*
-      type: regex
+        - awselb
   name: AWS-WAF
 - matchers:
     - part: headers.server
