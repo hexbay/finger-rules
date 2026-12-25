@@ -121,13 +121,6 @@
       type: word
       words:
         - "VMWARE FTP SERVER"
-- name: Horizon-DaaS
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "Horizon DaaS"
-
 - matchers:
     - part: cert
       type: word

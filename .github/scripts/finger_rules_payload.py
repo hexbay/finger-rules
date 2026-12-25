@@ -23,6 +23,9 @@ from typing import Any
 import yaml
 
 
+IGNORED_RULE_PATHS = {"http/info.yaml"}
+
+
 def word_to_key(value: str) -> str:
     return str(value).lower().replace(" ", "_").replace("-", "_")
 
@@ -32,7 +35,12 @@ def scan_rules(repo_dir: Path) -> dict[str, list[dict[str, Any]]]:
     for path in sorted(repo_dir.rglob("*.yaml")):
         if not path.is_file():
             continue
-        relative_path = path.relative_to(repo_dir).as_posix()
+        relative = path.relative_to(repo_dir)
+        if any(part.startswith(".") for part in relative.parts):
+            continue
+        relative_path = relative.as_posix()
+        if relative_path in IGNORED_RULE_PATHS:
+            continue
         try:
             data = yaml.safe_load(path.read_text(encoding="utf-8")) or []
         except Exception as exc:
@@ -41,7 +49,7 @@ def scan_rules(repo_dir: Path) -> dict[str, list[dict[str, Any]]]:
         if not isinstance(data, list):
             continue
 
-        file_vendor = relative_path.split("/", 1)[0].split(".", 1)[0]
+        file_vendor = path.stem
         for item in data:
             if not isinstance(item, dict) or not item.get("name"):
                 continue

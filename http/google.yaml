@@ -1,12 +1,5 @@
 # Google：主营互联网与云计算服务，相关产品包括 Google Cloud、Analytics、Web Server 和 Earth。
 - matchers:
-    - part: body
-      type: word
-      words:
-        - google-analytics.com/ga.js
-        - google-analytics.com/analytics.js
-  name: Google-Analytics
-- matchers:
     - part: headers.server
       type: word
       words:

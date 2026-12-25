@@ -1,0 +1,8 @@
+# Securepoint UTM shares the generic UTM name with Sophos but is a separate product.
+- name: securepoint_utm
+  vendor: securepoint
+  matchers:
+    - part: title
+      type: word
+      words:
+        - "Securepoint UTM"
