@@ -1176,12 +1176,6 @@
       type: word
       words:
         - "This is a SOCKS Proxy"
-- name: WebMail
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "Webmail Login"
 - name: Ascend-ERP
   matchers:
     - part: title

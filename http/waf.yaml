@@ -14,12 +14,6 @@
       type: word
   name: Incapsula-WAF
 - matchers:
-    - part: headers.server
-      words:
-        - WAF
-      type: word
-  name: WAF
-- matchers:
     - part: header
       words:
         - "wangzhan.360.cn"
@@ -108,22 +102,9 @@
 - matchers:
     - part: headers.server
       words:
-        - mod_security
-      type: word
-  name: mod_security
-- matchers:
-    - part: headers.server
-      words:
         - Barracuda
       type: word
   name: Barracuda-NG-Firewall
-- matchers:
-    - part: headers.server
-      words:
-        - Mod_Security
-      type: word
-  name: mod_security
-
 - matchers:
     - part: header
       words:
