@@ -54,6 +54,10 @@
       type: word
       words:
         - 'Jamf Pro'
+    - part: icon_hash
+      type: word
+      words:
+        - "1262005940"
 
 - name: Okta
   matchers:

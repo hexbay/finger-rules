@@ -1,0 +1,1958 @@
+# Migrated from legacy Cloudmap matchers that had no finger-rules entry.
+# Literal word matchers are used so AppFinger and Risk Radar ES DSL can both evaluate them.
+- name: 5vtechnologies_blueangelsoftwaresuite
+  matchers:
+  - part: body
+    type: word
+    words:
+    - /cgi-bin/webctrl.cgi?action=index_page
+- name: ac15_firmware
+  matchers:
+  - part: response
+    type: word
+    words:
+    - tenda ac15
+- name: acti_web_configurator
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Web Configurator - Version
+  - part: body
+    type: word
+    words:
+    - ACTi Corporation All Rights Reserved
+    - videoconfiguration.cgi
+- name: advantech_wise
+  matchers:
+  - part: body
+    type: word
+    words:
+    - remote manage your intelligent systems
+- name: alfresco
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '1333537166'
+- name: alibaba_cloud_object_storage_service
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'X-OSS-Object-Type:'
+    - 'X-OSS-Request-Id:'
+    - 'X-OSS-Storage-Class:'
+- name: alienvault
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1779611449'
+- name: apache_guacamole
+  matchers:
+  - part: body
+    type: word
+    words:
+    - images/guacamole-logo
+- name: apache_zookeeper
+  service: zookeeper
+- name: apacheroller
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Apache Roller
+- name: apachesyncope
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Apache Syncope
+- name: apple
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '1232159009'
+- name: appserv
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <font color="#000080" class="headd">&nbsp;&nbsp;&nbsp;<img src="appserv/softicon.gif"
+- name: arraynetworksvpn
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Array Networks VPN
+- name: asus_rt_ac88u
+  matchers:
+  - part: response
+    type: word
+    words:
+    - asus rt-ac88u
+- name: asus_rt_n16
+  matchers:
+  - part: title
+    type: word
+    words:
+    - ASUS-RT-N16
+- name: atutor
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <span id="howto">For guidance on using ATutor see the official
+- name: avantfax
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Web 2.0 HylaFAX management
+  - part: headers.set-cookie
+    type: word
+    words:
+    - AvantFAX=
+- name: avigilon_network_camera
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Avigilon Camera Login
+- name: azure
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Windows-Azure
+  - part: headers.set-cookie
+    type: word
+    words:
+    - ARRAffinity
+    - TiPMix
+- name: azure_monitor
+  matchers:
+  - part: headers.content-security-policy
+    type: word
+    words:
+    - js.monitor.azure.com
+- name: baget
+  matchers:
+  - part: title
+    type: word
+    words:
+    - BaGet
+- name: barracuda_ssl_vpn
+  matchers:
+  - part: title
+    type: word
+    words:
+    - barracuda ssl vpn
+- name: basler
+  matchers:
+  - part: body
+    type: word
+    words:
+    - basler ag
+- name: big_ip
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '878647854'
+- name: blackboard
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1593651747'
+- name: blesta
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - blesta_sid
+- name: blogengine.net
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <link rel="shortcut icon" href="pics/blogengine.ico" type="image/x-icon" />
+- name: bookstack
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - bookstack_session
+- name: boonex_dolphin
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Powered by                    Dolphin - <a href="finger://www.boonex.com/products/dolphin/">Free Community Software</a>
+- name: byzoro_smart
+  matchers:
+  - part: title
+    type: word
+    words:
+    - smart--管理平台
+- name: cadvisor
+  matchers:
+  - part: title
+    type: word
+    words:
+    - cAdvisor
+- name: cambium_networks
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-435817905'
+- name: camel
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Apache Camel
+- name: canny
+  matchers:
+  - part: headers.content-security-policy
+    type: word
+    words:
+    - //canny.io
+- name: canvas_lms
+  matchers:
+  - part: headers.x-canvas-meta
+    type: word
+    words:
+    - login/canvas
+- name: caprover
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '988422585'
+- name: cassandra
+  service: cassandra
+- name: castel
+  matchers:
+  - part: title
+    type: word
+    words:
+    - castel
+- name: cgit
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <div id='cgit'><table id='header'>
+  - part: body
+    type: word
+    words:
+    - <link rel='stylesheet' type='text/css' href='/cgit.css'/>
+- name: cisco_asa_5500_x
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="asa&nbsp;5500-x
+- name: cisco_data_center_network_manager
+  matchers:
+  - part: title
+    type: word
+    words:
+    - data center network manager
+- name: cisco_ios_xr
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: cisco ios-xr'
+- name: cisco_prime_infrastructure
+  matchers:
+  - part: title
+    type: word
+    words:
+    - cisco  prime infrastructure
+- name: cisco_rv016_vpn_router
+  matchers:
+  - part: response
+    type: word
+    words:
+    - realm="rv016
+- name: cisco_rv325
+  matchers:
+  - part: response
+    type: word
+    words:
+    - cisco small business rv325
+- name: cisco_rv340
+  matchers:
+  - part: cert
+    type: word
+    words:
+    - rv340
+- name: cisco_rv340w
+  matchers:
+  - part: title
+    type: word
+    words:
+    - cisco rv340w
+- name: cisco_rv345
+  matchers:
+  - part: cert
+    type: word
+    words:
+    - rv345
+- name: cisco_rv345p
+  matchers:
+  - part: title
+    type: word
+    words:
+    - cisco rv345p
+- name: cisco_ucs_director
+  matchers:
+  - part: body
+    type: word
+    words:
+    - cisco ucs director
+- name: ciscopix
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Cisco PIX
+- name: citrix_access_gateway
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '"/vpn/resources/{lang}'
+- name: clansphere
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <title>ClanSphere - News</title>
+  - part: body
+    type: word
+    words:
+    - <meta name="generator" content="ClanSphere" />
+- name: clicksharewebserver
+  matchers:
+  - part: title
+    type: word
+    words:
+    - ClickShare WebServer
+- name: clockwork
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'X-Clockwork-Version:'
+- name: commvault
+  matchers:
+  - part: title
+    type: word
+    words:
+    - CommVault
+- name: contao
+  matchers:
+  - part: body
+    type: word
+    words:
+    - 'This website is powered by Contao Open Source CMS :: Licensed under GNU/LGPL'
+- name: coremail
+  matchers:
+  - part: title
+    type: word
+    words:
+    - coremail 电子邮局
+  - part: body
+    type: word
+    words:
+    - coremail/common
+  - part: response
+    type: word
+    words:
+    - coremail mail
+- name: couchbase
+  matchers:
+  - part: title
+    type: word
+    words:
+    - couchbase console
+  - part: response
+    type: word
+    words:
+    - realm="couchbase
+- name: couchdb
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - CouchDB
+- name: dahua_dss
+  matchers:
+  - part: title
+    type: word
+    words:
+    - dahua_dss
+- name: das_usm
+  matchers:
+  - part: title
+    type: word
+    words:
+    - 明御运维审计与风险控制系统
+- name: debian
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - debian
+- name: deluge
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '944969688'
+- name: dgnd3700
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="dgnd3700
+- name: dir_505
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <a href="javascript:check_is_modified('http://support.dlink.com/')"><script>lang_obj.write('lng038')
+- name: dlink_dar_8000
+  matchers:
+  - part: body
+    type: word
+    words:
+    - dar-8000
+- name: dlink_dsr_1000
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-1000 </div>
+- name: dlink_dsr_1000n
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-1000n </div>
+- name: dlink_dsr_150
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-150 </div>
+- name: dlink_dsr_150n
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-150n </div>
+- name: dlink_dsr_250
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-250 </div>
+- name: dlink_dsr_250n
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-250n </div>
+- name: dlink_dsr_500
+  matchers:
+  - part: body
+    type: word
+    words:
+    - unified services router - dsr-500 </div>
+- name: dlink_dsr_500n
+  matchers:
+  - part: response
+    type: word
+    words:
+    - dsr-500n
+- name: doccano
+  matchers:
+  - part: title
+    type: word
+    words:
+    - doccano
+- name: docusaurus
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Docusaurus
+- name: dvg_n5402sp
+  matchers:
+  - part: title
+    type: word
+    words:
+    - dvg-n5402sp/c1
+- name: dynamicweb
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - dynamicweb
+- name: e_learning
+  matchers:
+  - part: body
+    type: word
+    words:
+    - method="post" action="/eln3_asp/login.do
+- name: ecshop
+  matchers:
+  - part: body
+    type: word
+    words:
+    - ECSHOP v
+- name: emlog
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="emlog
+- name: eprints
+  matchers:
+  - part: title
+    type: word
+    words:
+    - EPrints
+- name: extplorer
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <title>Login - eXtplorer</title>
+- name: eyesofnetwork
+  matchers:
+  - part: title
+    type: word
+    words:
+    - EyesOfNetwork
+- name: eyou_mail
+  matchers:
+  - part: body
+    type: word
+    words:
+    - eYouMail
+- name: fastcgi_echo
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <title>FastCGI echo</title><h1>FastCGI echo</h1>
+- name: firebase
+  matchers:
+  - part: headers.vary
+    type: word
+    words:
+    - x-fh-requested-host
+- name: flask
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Werkzeug
+- name: flir_ax8
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '<p style="display: inline-block" id="login-title">FLIR AX8'
+- name: forkcms
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Fork CMS
+- name: gitbook
+  matchers:
+  - part: title
+    type: word
+    words:
+    - GitBook
+- name: github_pages
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - GitHub.com
+  - part: title
+    type: word
+    words:
+    - GitHub Pages
+- name: gitlist
+  matchers:
+  - part: body
+    type: word
+    words:
+    - gitlist
+- name: gl_inet_router
+  matchers:
+  - part: body
+    type: word
+    words:
+    - /cgi-bin/login_cgi?action=checklogin
+- name: goahead
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - goahead
+- name: grandnode
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - grand.customer
+- name: h3c_er5100g2
+  matchers:
+  - part: title
+    type: word
+    words:
+    - er5100g2系统管理
+- name: h3c_erg2_1350w
+  matchers:
+  - part: title
+    type: word
+    words:
+    - erg2-1350w系统管理
+- name: h3c_erg2_450w
+  matchers:
+  - part: title
+    type: word
+    words:
+    - erg2-450w系统管理
+- name: hanming_video_conferencing
+  matchers:
+  - part: body
+    type: word
+    words:
+    - /resources/fmweb/other/js/login.js
+- name: hazelcast_management_center
+  matchers:
+  - part: body
+    type: word
+    words:
+    - hazelcast
+- name: hbase
+  matchers:
+  - part: title
+    type: word
+    words:
+    - hbase region
+  - part: header
+    type: word
+    words:
+    - x-powered-by:hbase
+  - part: response
+    type: word
+    words:
+    - hbase
+- name: hishop
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'hishop:'
+  - part: body
+    type: word
+    words:
+    - hishop development team
+- name: hostinger
+  matchers:
+  - part: headers.platform
+    type: word
+    words:
+    - hostinger
+- name: hp_laserjet_printer
+  matchers:
+  - part: body
+    type: word
+    words:
+    - HP 9250C Digital Sender Series
+    - hp 9200C Digital Sender
+- name: hpintegratedlights_outweb
+  matchers:
+  - part: title
+    type: word
+    words:
+    - HP Integrated Lights-Out web
+- name: hubspot_cms_hub
+  matchers:
+  - part: headers.x-powered-by
+    type: word
+    words:
+    - hubspot
+- name: ibarn
+  matchers:
+  - part: title
+    type: word
+    words:
+    - iBarn
+- name: imcat
+  matchers:
+  - part: title
+    type: word
+    words:
+    - imcat
+- name: imo_cloud_office
+  matchers:
+  - part: body
+    type: word
+    words:
+    - title="imo云办公室" href="http://imoffice.com
+- name: imperia_cms
+  matchers:
+  - part: title
+    type: word
+    words:
+    - imperia CMS
+- name: infinispan
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '647951307'
+- name: intelbras_roteador_wireless_n_win300
+  matchers:
+  - part: title
+    type: word
+    words:
+    - roteador wireless n win 300
+- name: intelbras_roteador_wireless_n_wrn342_slim
+  matchers:
+  - part: title
+    type: word
+    words:
+    - roteador wireless n wrn342 slim
+- name: intercom
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Intercom
+- name: ioncube_loader
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <h2>ionCube Loader Wizard</h2><p class="alert">An updated version of this Wizard script is available <a href="finger://loaders.ioncube.com/">here</a>.</p>
+  - part: body
+    type: word
+    words:
+    - <div id="loading"><script type="text/javascript">document.write('<p>Initialising<br>ionCube Loader Wizard<br><span id="status"></span></p>');</script>
+- name: ip2location.io
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - ip2location_redirection_first_visit
+- name: itop
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '<p><b>Error</b>: Unable to read the configuration file: ''config-itop.php''. Please check the access rights on this
+      file.</p>'
+  - part: body
+    type: word
+    words:
+    - '<p><b>Security Warning</b>: the configuration file ''config-itop.php'' should be read-only.</p><p>Please modify the
+      access rights to this file.</p>'
+  - part: body
+    type: word
+    words:
+    - <title>iTop Login</title>
+- name: jeesns
+  matchers:
+  - part: title
+    type: word
+    words:
+    - jeesns
+- name: jive
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'X-Jive-Chrome-Wrapped:'
+    - 'X-Jive-Flow-Id:'
+    - 'X-Jive-Request-Id:'
+    - 'X-Jive-User-Id:'
+    - 'X-Jsl:'
+- name: kerio_control_firewall
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-631002664'
+- name: kindeditor
+  matchers:
+  - part: body
+    type: word
+    words:
+    - kindeditor-min.js
+- name: kinsta
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'X-Kinsta-Cache:'
+  - part: title
+    type: word
+    words:
+    - Kinsta
+- name: kong
+  matchers:
+  - part: headers.via
+    type: word
+    words:
+    - kong/
+- name: kubeflow
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1203021870'
+- name: lionwiki
+  matchers:
+  - part: title
+    type: word
+    words:
+    - LionWiki
+- name: liquidfiles
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '541087742'
+- name: listserv
+  matchers:
+  - part: body
+    type: word
+    words:
+    - alt="Powered by the LISTSERV Email List Manager" title="Powered by the LISTSERV Email List Manager" border="0"></a>
+  - part: body
+    type: word
+    words:
+    - <TITLE>LISTSERV - Redirecting ...</TITLE>
+- name: litespeed_web_admin_console
+  matchers:
+  - part: title
+    type: word
+    words:
+    - litespeed webadmin console
+- name: livebos
+  matchers:
+  - part: title
+    type: word
+    words:
+    - LiveBOS
+- name: livezilla
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <!-- finger://www.LiveZilla.net Tracking Code --><div id="livezilla_tracking" style="display:none"></div>
+  - part: body
+    type: word
+    words:
+    - <address><a href="finger://www.livezilla.net" target="_blank">LiveZilla - Freeware Live Support</a></address>
+  - part: body
+    type: word
+    words:
+    - <title>LiveZilla - Freeware Live Support - finger://www.livezilla.net</title>
+  - part: body
+    type: word
+    words:
+    - <td><br><br><br><strong>Thank you for using LiveZilla!</strong></td>
+- name: lokomedia
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Lokomedia
+- name: luci
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '<a style="color: white; text-decoration: none" href="/cgi-bin/luci">LuCI - Lua Configuration Interface</a>'
+  - part: body
+    type: word
+    words:
+    - <link rel="stylesheet" type="text/css" media="screen" href="/luci-static/openwrt.org/cascade.css" />
+  - part: body
+    type: word
+    words:
+    - <li><a href="/cgi-bin/luci/admin/">Administration</a></li>
+- name: magicflow
+  matchers:
+  - part: title
+    type: word
+    words:
+    - MagicFlow防火墙网关
+- name: mailcow
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '2146763496'
+- name: mailman
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Delivered by Mailman
+- name: manageengine_applications_manager
+  matchers:
+  - part: title
+    type: word
+    words:
+    - ManageEngine Applications Manager
+- name: mcafee_epolicy_orchestrator
+  matchers:
+  - part: title
+    type: word
+    words:
+    - ePolicy Orchestrator
+- name: mcafee_sidewinder_7.0
+  matchers:
+  - part: response
+    type: word
+    words:
+    - sidewinder 7.0
+- name: mcafee_sidewinder_8
+  matchers:
+  - part: response
+    type: word
+    words:
+    - sidewinder 8
+- name: memcached
+  matchers:
+  - part: title
+    type: word
+    words:
+    - memcached
+- name: meteor
+  matchers:
+  - part: body
+    type: word
+    words:
+    - __meteor-css__
+- name: microsoft_asp.net
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - ASP.NET_SessionId
+    - .AspNetCore
+- name: microsoft_excel
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft Excel
+  - part: body
+    type: word
+    words:
+    - urn:schemas-microsoft-com:office:excel
+- name: microsoft_powerpoint
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft PowerPoint
+  - part: body
+    type: word
+    words:
+    - urn:schemas-microsoft-com:office:powerpoint
+- name: microsoft_publisher
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft Publisher
+  - part: body
+    type: word
+    words:
+    - urn:schemas-microsoft-com:office:publisher
+- name: microsoft_silverlight
+  matchers:
+  - part: body
+    type: word
+    words:
+    - get microsoft silverlight
+- name: microsoft_windows_business_server
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Windows Small Business Server 2003
+    - Windows Small Business Server 2008
+  - part: body
+    type: word
+    words:
+    - Remote Web Workplace
+- name: microsoft_word
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft Word
+  - part: body
+    type: word
+    words:
+    - urn:schemas-microsoft-com:office:word
+- name: microsoftazure
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft Azure
+- name: microsoftlyncsip
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Microsoft Lync SIP
+- name: mod_fastcgi
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - mod_fastcgi
+- name: mojoportal
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <a href='finger://www.mojoportal.com' >Powered by mojoPortal</a>
+  - part: body
+    type: word
+    words:
+    - <a href='finger://www.mojoportal.com'  title='mojoPortal.com'>Powered by mojoPortal</a>
+  - part: body
+    type: word
+    words:
+    - <img src="../Data/SiteImages/mojoportal-logo-med.gif" alt="mojoPortal Content Management System" />
+- name: motioneye
+  matchers:
+  - part: body
+    type: word
+    words:
+    - static/img/motioneye-logo.svg
+- name: movable_type
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Movable Type
+- name: musicbox
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <link rel="stylesheet" href="template/musicboxv2.css" type="text/css">
+- name: my_cloud_wdbctl0020hwt_firmware
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1074357885'
+- name: mysqldumper
+  matchers:
+  - part: body
+    type: word
+    words:
+    - SQLCombo
+- name: netbox
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - NetBox
+- name: netdata
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '1302486561'
+- name: netgear_r6020
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="r6020
+- name: netgear_r6080
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="r6080
+- name: netgear_r6220
+  matchers:
+  - part: title
+    type: word
+    words:
+    - netgear router r6220
+- name: netgear_wnr2020
+  matchers:
+  - part: response
+    type: word
+    words:
+    - netgear wnr2020
+- name: netlify
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Netlify
+- name: netpower
+  matchers:
+  - part: title
+    type: word
+    words:
+    - netpower
+- name: netscaler(citrixsystems)
+  matchers:
+  - part: body
+    type: word
+    words:
+    - NetScaler
+- name: netsweeper
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <a href="finger://www.poweredbynetsweeper.com"><img src="finger://www.poweredbynetsweeper.com/images/deny/global/poweredbynetsweeper.gif"
+      border="0" alt="" align="top" /></a></td>
+  - part: body
+    type: word
+    words:
+    - <a href="finger://www.poweredbynetsweeper.com"><img align=top border=0 src="finger://www.poweredbynetsweeper.com/images/deny/global/poweredbynetsweeper.gif"></a>
+  - part: body
+    type: word
+    words:
+    - <BR><SPAN class='netsweepersmbtextatbottomofloginscreen'>
+- name: nexusphp
+  matchers:
+  - part: body
+    type: word
+    words:
+    - NexusPHP
+- name: nginxplus
+  matchers:
+  - part: title
+    type: word
+    words:
+    - NginxPlus
+- name: node.js
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Node.js
+- name: nsfocus_uts
+  matchers:
+  - part: body
+    type: word
+    words:
+    - /uts_v2/webstatic/
+- name: nuxeo
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Nuxeo
+- name: nuxt.js
+  matchers:
+  - part: body
+    type: word
+    words:
+    - id="__nuxt"
+- name: oa8000
+  matchers:
+  - part: body
+    type: word
+    words:
+    - /oaapp/webobjects/oaapp.woa
+- name: ocs_inventory_ng
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <LINK REL='StyleSheet' TYPE='text/css' HREF='css/ocsreports.css'>
+- name: oneinstack
+  matchers:
+  - part: body
+    type: word
+    words:
+    - oneinstack.com
+- name: open_edx
+  matchers:
+  - part: body
+    type: word
+    words:
+    - id="footer-openedx
+- name: openkm
+  matchers:
+  - part: title
+    type: word
+    words:
+    - OpenKM Login
+- name: openproject
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '1836828108'
+- name: openstack
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '786533217'
+- name: openwebanalytics
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Open Web Analytics
+- name: opnsense
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1148190371'
+- name: orientdb
+  matchers:
+  - part: title
+    type: word
+    words:
+    - redirecting to orientdb
+- name: paloaltonetworkspanos
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Palo Alto Networks PANOS
+- name: pantheon
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'X-Pantheon-Edge-Server:'
+  - part: headers.server
+    type: word
+    words:
+    - Pantheon
+- name: payaraserver
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Payara Server
+- name: pear
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Installed Packages
+    - Channel
+    condition: and
+- name: peoplenet_ikey
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <div id="ikey_conter">
+- name: phoenix
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Phoenix
+- name: php168
+  matchers:
+  - part: title
+    type: word
+    words:
+    - PHP168
+- name: php_probe_upupw
+  matchers:
+  - part: title
+    type: word
+    words:
+    - php探针-upupw绿色服务器平台
+- name: phpcollab
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Powered by PhpCollab
+- name: phppgadmin
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <td><span class="appname">phpPgAdmin</span></td>
+- name: pinpoint
+  matchers:
+  - part: title
+    type: word
+    words:
+    - pinpoint
+  - part: body
+    type: word
+    words:
+    - content="https://pinpoint.app
+- name: piwigo
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <meta name="generator" content="Piwigo (aka PWG), see piwigo.org">
+  - part: body
+    type: word
+    words:
+    - <meta name="generator" content="Piwigo, piwigo.org">
+- name: plex_media_server
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <MediaGrabber identifier="tv.plex.dvblex
+- name: postgresql
+  service: postgres
+- name: postgresql
+  matchers:
+  - part: title
+    type: word
+    words:
+    - PostgreSQL
+- name: processmaker
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <a href="finger://www.processmaker.com" alt="Powered by ProcessMaker - Open Source Workflow & Business Process Management
+      (BPM) Management Software" title="Powered by ProcessMaker" target="_blank">
+  - part: body
+    type: word
+    words:
+    - <div class="companyLogo"><img src="/images/processmaker2.logo2.png"/></div>
+- name: proftpd
+  service: ftp
+  matchers:
+  - part: body
+    type: word
+    words:
+    - ProFTPD
+- name: prototype
+  matchers:
+  - part: body
+    type: word
+    words:
+    - prototype.js
+- name: qts
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - 'native os : qts'
+- name: quixplorer
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <A class="title" href="finger://quixplorer.sourceforge.net" target="_blank">QuiXplorer</A> - <A href="finger://quix.tk"
+      target="_blank">the QuiX project</A></SMALL>
+- name: rails
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Rails Admin
+- name: redis
+  service: redis
+- name: rethinkdb
+  matchers:
+  - part: title
+    type: word
+    words:
+    - RethinkDB
+- name: rumpus
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-1528414776'
+- name: sahipro
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Sahi Pro
+- name: sangfor_osm
+  matchers:
+  - part: body
+    type: word
+    words:
+    - window.location.href="https://"+window.location.host+"/fort/login
+- name: sap_system
+  matchers:
+  - part: response
+    type: word
+    words:
+    - realm="sap-system
+- name: sap_web_application_server
+  matchers:
+  - part: header
+    type: word
+    words:
+    - sap-usercontext
+- name: sarg
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <tr><th><a href="finger://sarg.sourceforge.net"><img src="./images/sarg.png" title="SARG, Squid Analysis Report Generator.
+      Logo by Osamu Matsuzaki" alt="Sarg"></a>&nbsp;Squid Analysis Report Generator</th></tr>
+  - part: body
+    type: word
+    words:
+    - <tr><th class="logo"><a href="finger://sarg.sourceforge.net"><img src="./images/sarg.png" border="0" align="absmiddle"
+      title="SARG, Squid Analysis Report Generator. Logo by Osamu Matsuzaki"></a>&nbsp;<font class="logo">Squid Analysis Report
+      Generator</font></th></tr>
+  - part: body
+    type: word
+    words:
+    - <tr><th class="logo"><a href="finger://sarg.sourceforge.net"><img src="../images/sarg.png" border="0" align="absmiddle"
+      title="SARG, Squid Analysis Report Generator. Logo by Osamu Matsuzaki"></a>&nbsp;<font class="logo">Squid Analysis Report
+      Generator</font></th></tr>
+- name: seafile
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-12700016'
+- name: sendmail
+  matchers:
+  - part: title
+    type: word
+    words:
+    - sendmail
+- name: seo_panel
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '<title>Seo Panel: Login section</title>'
+- name: sickbeard
+  matchers:
+  - part: title
+    type: word
+    words:
+    - SickBeard
+- name: siebel
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <p>Scripting is used to manage data interactions between the Siebel server/Web Server and the User Interface. This requires
+      JavaScript to be enabled  in the web browser </p>
+  - part: body
+    type: word
+    words:
+    - alert("Your session timed out because you were idle for too long.  Please log in again to resume.\nIf you had a Siebel
+      attachment open, your changes may have been lost.  Please save the file locally, close it, and reattach it to the appropriate
+      record.");
+- name: siteengine
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="boka siteengine
+- name: skillsoft_skillport_lms
+  matchers:
+  - part: body
+    type: word
+    words:
+    - skillportfe
+  - part: header
+    type: word
+    words:
+    - 'X-SP-FE:'
+  - part: headers.set-cookie
+    type: word
+    words:
+    - SP5FE=
+    - SP6FE=
+    - SP7FE=
+- name: skycaiji
+  matchers:
+  - part: title
+    type: word
+    words:
+    - SkyCaiji
+- name: skywalking
+  matchers:
+  - part: title
+    type: word
+    words:
+    - skywalking
+- name: smf
+  matchers:
+  - part: body
+    type: word
+    words:
+    - document.getElementById("upshrink").src = smf_images_url +
+- name: sourcebans
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <a href="finger://www.sourcebans.net" target="_blank"><img src="images/sb.png" alt="SourceBans" border="0" /></a><br/>
+- name: sphinx
+  matchers:
+  - part: body
+    type: word
+    words:
+    - sphinxsidebar
+- name: spring_cloud_netflix
+  matchers:
+  - part: title
+    type: word
+    words:
+    - hystrix dashboard
+- name: spring_framework
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - org.springframework.web.servlet.i18n.CookieLocaleResolver.LOCALE=
+- name: sqlitemanager
+  matchers:
+  - part: body
+    type: word
+    words:
+    - '<!-- SQLiteFunctionProperties.class.php : propView() -->'
+  - part: body
+    type: word
+    words:
+    - '<!-- common.lib.php : displayMenuTitle() -->'
+  - part: body
+    type: word
+    words:
+    - "<td style=\"white-space: nowrap\">\t<form name=\"database\" action=\"main.php\" enctype=\"multipart/form-data\" method=\"\
+      POST\" onSubmit=\"checkPath();\" target=\"main\">"
+  - part: body
+    type: word
+    words:
+    - '<h2 class="sqlmVersion">Database : <a href="main.php?dbsel='
+- name: storm
+  matchers:
+  - part: title
+    type: word
+    words:
+    - storm ui
+  - part: body
+    type: word
+    words:
+    - stormtimestr
+- name: strikingly
+  matchers:
+  - part: body
+    type: word
+    words:
+    - strikingly.com
+- name: sweetrice
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Powered By <a href="finger://www.basic-cms.org">Basic CMS SweetRice</a>
+- name: symantec_messaging_gateway
+  matchers:
+  - part: response
+    type: word
+    words:
+    - symantec messaging gateway
+- name: sympa
+  matchers:
+  - part: body
+    type: word
+    words:
+    - sympa.org
+- name: teampass
+  matchers:
+  - part: title
+    type: word
+    words:
+    - TeamPass
+- name: telefone_ip_tip200
+  matchers:
+  - part: title
+    type: word
+    words:
+    - telefone ip tip200/200 lite
+- name: terramaster_nas
+  matchers:
+  - part: response
+    type: word
+    words:
+    - 'x-powered-by: terramaster'
+- name: thinkadmin
+  matchers:
+  - part: title
+    type: word
+    words:
+    - ThinkAdmin
+- name: thinkific
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - _thinkific_session
+- name: tinyproxy
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - tinyproxy/
+- name: twonkyserver
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <html><head><title>TwonkyServer Media Browser</title>
+- name: ultraseek
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Ultraseek
+- name: unifi_camera
+  matchers:
+  - part: body
+    type: word
+    words:
+    - css/ubnt-icon
+- name: uniview_nvr516
+  matchers:
+  - part: response
+    type: word
+    words:
+    - realm="nvr516
+- name: uwsgi
+  matchers:
+  - part: title
+    type: word
+    words:
+    - uWSGI
+- name: vercel
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Vercel
+    - now
+- name: virtuemart
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <div id="vmmainpage
+- name: vmware_server_2
+  matchers:
+  - part: body
+    type: word
+    words:
+    - content="vmware server is virtual
+- name: vnc
+  service: vnc
+- name: vnc
+  matchers:
+  - part: body
+    type: word
+    words:
+    - vncviewer.class
+    - vncviewer.jar
+- name: web2py
+  matchers:
+  - part: headers.x-powered-by
+    type: word
+    words:
+    - web2py
+- name: webctrl
+  matchers:
+  - part: title
+    type: word
+    words:
+    - WebCTRL
+- name: webgrind
+  matchers:
+  - part: body
+    type: word
+    words:
+    - webgrind
+- name: windows
+  service: rdp
+- name: windows
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: microsoft-windows'
+  - part: response
+    type: word
+    words:
+    - win64
+- name: windows7
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - 'native os : windows 6.1'
+- name: windows_2000
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows 2000'
+- name: windows_8
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - microsoft windows 8
+- name: windows_8.1
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - 'native os : windows 8.1'
+- name: windows_azure
+  matchers:
+  - part: icon_hash
+    type: word
+    words:
+    - '-2125083197'
+- name: windows_business_server
+  matchers:
+  - part: body
+    type: word
+    words:
+    - href="/remote">remote web workplace
+- name: windows_ce
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - WinCE
+- name: windows_nt_6.1
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows nt 6.1'
+- name: windows_server
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - Win32
+    - Win64
+- name: windows_server_2003
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows server 2003'
+- name: windows_server_2008
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows server 2008'
+- name: windows_server_2012
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows server 2012'
+- name: windows_server_2016
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows server 2016'
+- name: windows_small_business_server_2011
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - windows small business server 2011
+- name: windows_vista
+  matchers:
+  - part: header
+    type: word
+    words:
+    - 'server: windows vista'
+- name: windowsxp
+  service: smb
+  matchers:
+  - part: response
+    type: word
+    words:
+    - 'native os : windows 5.1'
+- name: wix
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - _wixAB3
+    - svSession
+- name: wp_rocket
+  matchers:
+  - part: title
+    type: word
+    words:
+    - WP Rocket
+- name: xerox_printers
+  matchers:
+  - part: body
+    type: word
+    words:
+    - Phaser 4500DT
+    - Phaser 7700DN
+    - Phaser 8400DP-1
+- name: xiuno
+  matchers:
+  - part: body
+    type: word
+    words:
+    - xiuno/xiunobbs
+- name: xoops
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <meta name="generator" content="XOOPS" />
+  - part: body
+    type: word
+    words:
+    - <meta name="author" content="XOOPS" />
+- name: yaws
+  matchers:
+  - part: headers.server
+    type: word
+    words:
+    - yaws
+- name: yearning
+  matchers:
+  - part: title
+    type: word
+    words:
+    - Yearning
+- name: youphptube_encoder
+  matchers:
+  - part: body
+    type: word
+    words:
+    - youphptube
+- name: zblog
+  matchers:
+  - part: title
+    type: word
+    words:
+    - zblog
+- name: zendesk
+  matchers:
+  - part: headers.set-cookie
+    type: word
+    words:
+    - _help_center_session
+    - _zendesk_cookie
+    - _zendesk_shared_session
+- name: zte_zxv10_h108l
+  matchers:
+  - part: title
+    type: word
+    words:
+    - zxv10 h108n
+- name: zyxel_emg2926
+  matchers:
+  - part: body
+    type: word
+    words:
+    - <li class="modelname">emg2926</li>
+- name: zyxel_emg2926_q10a
+  matchers:
+  - part: response
+    type: word
+    words:
+    - emg2926-q10a
+- name: zyxel_nwa1100_nh
+  matchers:
+  - part: response
+    type: word
+    words:
+    - nwa1100-nh
+- name: zyxel_usg20_vpn
+  matchers:
+  - part: response
+    type: word
+    words:
+    - usg20-vpn
+- name: zyxel_usg310
+  matchers:
+  - part: response
+    type: word
+    words:
+    - usg310
+- name: zyxel_zywall_310
+  matchers:
+  - part: title
+    type: word
+    words:
+    - zywall 310
+- name: 惠尔顿e地通socks5vpn登录系统
+  matchers:
+  - part: title
+    type: word
+    words:
+    - 惠尔顿 e地通Socks5 VPN登录系统
+- name: 汇文图书馆书目检索系统
+  matchers:
+  - part: title
+    type: word
+    words:
+    - 汇文图书馆书目检索系统
+- name: 飞鱼星科技路由器
+  matchers:
+  - part: title
+    type: word
+    words:
+    - 飞鱼星科技路由器
