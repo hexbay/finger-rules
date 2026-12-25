@@ -14,9 +14,9 @@
         - "kbn-name"
         - "kibana"
     - part: headers.x-app-name
+      type: word
       words:
         - kibana
-      type: regex
     - name: version
       part: body
       regex:
