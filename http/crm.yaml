@@ -56,10 +56,15 @@
 - name: espocrm
   vendor: espocrm
   matchers:
+    - part: title
+      type: word
+      words:
+        - "EspoCRM"
     - part: body
       type: word
       words:
           - "Welcome to Espocrm"
+
 - name: salesforce_community
   vendor: salesforce
   matchers:

@@ -54,12 +54,6 @@
       type: word
       words:
         - FortiProxy
-- name: FortiLogger
-  matchers:
-    - part: title
-      type: word
-      words:
-        - FortiLogger
 - name: FortiDDoS
   matchers:
     - part: title

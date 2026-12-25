@@ -6,6 +6,10 @@
       type: word
       words:
         - "Argo CD"
+    - part: title
+      type: word
+      words:
+        - "Argo CD"
 
 - name: Argo Workflows
   vendor: argoproj

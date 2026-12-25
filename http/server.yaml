@@ -402,13 +402,13 @@
       words:
         - Cowboy
       type: word
-- matchers:
-    - name: version
-      part: headers.server
-      regex:
-        - Mbedthis-Appweb(:?/(.*))
-      type: regex
-  name: APP-WEB
+- name: app_web
+  vendor: embedthis
+  matchers:
+    - part: headers.server
+      type: word
+      words:
+        - "Mbedthis-Appweb"
 
 - name: Konichiwa
   matchers:

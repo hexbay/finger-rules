@@ -393,12 +393,6 @@
         - greywizard
   name: GreyWizard-Firewall
 - matchers:
-    - part: headers.server
-      words:
-        - Beluga
-      type: word
-  name: Beluga-CDN
-- matchers:
     - part: header
       words:
         - X-DIS-Request-ID
@@ -549,12 +543,13 @@
         - sitelock-site-verification
       type: word
   name: SiteLock-TrueShield
-- matchers:
+- name: sophos_utm
+  vendor: sophos
+  matchers:
     - part: body
-      words:
-        - Powered by UTM Web Protection
       type: word
-  name: Sophos-UTM
+      words:
+        - "Powered by UTM Web Protection"
 
 - name: NSFOCUS-NF
   matchers:

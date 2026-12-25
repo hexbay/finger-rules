@@ -181,12 +181,6 @@
       part: header
       words:
         - "zend framework"
-- name: Rocket Chat
-  matchers:
-    - type: word
-      part: body
-      words:
-        - "Rocket.Chat"
 - name: 瑞友天翼应用虚拟化系统
   matchers:
     - type: word
@@ -482,11 +476,17 @@
       words:
         - "weiphp.css"
 - name: rocket.chat
+  vendor: rocket.chat
   matchers:
-    - type: word
-      part: icon_hash
+    - part: body
+      type: word
+      words:
+        - "Rocket.Chat"
+    - part: icon_hash
+      type: word
       words:
         - "225632504"
+
 - name: phpDocumentor
   matchers:
     - type: word
@@ -1198,12 +1198,6 @@
       type: word
       words:
         - "Snippets API"
-- name: Espo-CRM
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "EspoCRM"
 - name: Plesk-Obsidian
   matchers:
     - part: title
@@ -1453,12 +1447,6 @@
         - "Aptus Login"
         - Intellian Aptus Web
 
-- name: Aqua-Enterprise
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "Aqua Enterprise"
 - name: Archibus
   matchers:
     - part: title
@@ -1530,12 +1518,6 @@
       type: word
       words:
         - "Ovirt-Engine"
-- name: Open-Bullet2
-  matchers:
-    - part: icon_hash
-      type: word
-      words:
-        - "-1264095219"
 - name: Pritunl
   matchers:
     - part: title
@@ -2543,12 +2525,6 @@
       type: word
       words:
         - "DbGate"
-- name: ArgoCD
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "Argo CD"
 - name: Docker-UI
   matchers:
     - part: body
@@ -2670,12 +2646,6 @@
         - "681877237"
 
 
-- name: CodeChecker
-  matchers:
-    - type: word
-      part: icon_hash
-      words:
-        - "-1496590341"
 - name: webuzo
   matchers:
     - part: title
@@ -3460,13 +3430,6 @@
       type: word
       words:
         - "1380908726"
-
-- name: Clickhouse
-  matchers:
-    - part: header
-      type: word
-      words:
-        - "X-Clickhouse-Summary"
 
 - name: netalertx
   matchers:
@@ -5544,17 +5507,6 @@
       words:
         - "icon-gauge eSM"
   matchers-condition: or
-- name: helix_core
-  vendor: perforce
-  matchers:
-    - part: body
-      type: word
-      words:
-        - "P4D"
-    - part: port
-      type: word
-      words:
-        - 1666 
 - name: remote_spark_gateway
   vendor: sparkview
   matchers:
@@ -6399,13 +6351,18 @@
       type: word
       words:
         - "Cluster Overview - Trino"
-- name: OpenBullet2
+- name: openbullet2
   vendor: openbullet
   matchers:
+    - part: icon_hash
+      type: word
+      words:
+        - "-1264095219"
     - part: title
       type: word
       words:
         - "Openbullet2WebClient"
+
 - name: mesop
   vendor: mesop_dev
   matchers:

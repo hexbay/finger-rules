@@ -181,12 +181,6 @@
       type: word
       words:
         - "Tenda Wi-Fi"
-- name: PfSense-Wifi
-  matchers:
-    - part: title
-      type: word
-      words:
-        - "pfSense-fsl-wifi"
 - name: Inhand-Router
   matchers:
     - part: title

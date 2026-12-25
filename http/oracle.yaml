@@ -164,12 +164,6 @@
       type: word
       words:
         - "Oracle WebCenter"
-- name: RV134W
-  matchers:
-    - part: body
-      type: word
-      words:
-        - "RV134W Wireless-AC VPN Firewall"
 - matchers:
     - group: 1
       name: version

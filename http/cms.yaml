@@ -595,13 +595,6 @@
       type: word
       words:
         - 'Powered by Mara cms'
-- name: Mara-CMS
-  matchers:
-    - part: body
-      type: word
-      words:
-        - 'Powered by Mara cms'
-
 - name: Backdrop
   matchers:
     - part: body
@@ -620,12 +613,18 @@
       type: word
       words:
         - '凡诺'
-- name: ExponentCMS
+- name: exponent_cms
+  vendor: exponentcms
   matchers:
     - part: body
       type: word
       words:
-        - '/exponentcms/'
+        - "/exponentcms/"
+    - part: body
+      type: word
+      words:
+        - "Exponent Content Management System"
+
 - name: Navigate-CMS
   matchers:
     - part: title
@@ -833,12 +832,6 @@
       words:
         - Elxis CMS
   name: Elxis-cms
-- matchers:
-    - part: body
-      words:
-        - Exponent Content Management System
-      type: word
-  name: Exponent-CMS
 - matchers:
     - part: body
       type: word
@@ -1250,16 +1243,21 @@
       words:
         - <!-- Powered by MistCMS @ dvondrake.com -->
   name: MistCMS
-- matchers:
+- name: modx
+  matchers:
+    - part: headers.x-powered-by
+      type: word
+      words:
+        - "modx"
     - part: body
       type: word
       words:
-        - <meta name="generator" content="ModX
+        - '<meta name="generator" content="ModX'
     - part: body
       type: word
       words:
-        - <script type="text/javascript">var MODX_MEDIA_PATH
-  name: ModXcms
+        - '<script type="text/javascript">var MODX_MEDIA_PATH'
+
 - matchers:
     - part: body
       type: word
@@ -1819,13 +1817,6 @@
       type: word
       words:
         - "Powered by phpwind"
-
-- matchers:
-  - part: headers.x-powered-by
-    type: word
-    words:
-    - "modx"
-  name: modx
 
 - matchers:
   - part: body
